@@ -1,0 +1,21 @@
+{
+  "name": "agy-powertools-mods-session-health",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Companion mod for Agy Powertools: dynamic green/amber/red session upload-load ring inside Antigravity's composer footer with click-to-open traffic and Prompt Cache diagnostics.",
+  "license": "MIT",
+  "author": "flycloudW",
+  "engines": {
+    "node": ">=22.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flycloudW/agy-powertools-mods-session-health.git"
+  },
+  "scripts": {
+    "check": "node --check lib/scanner.mjs && node --check lib/cdp-bridge.mjs && node --check lib/overview-badge-ui.js && node --check sidecars/health/main.mjs && node --check scripts/build-release.mjs",
+    "test": "node --test test/scanner.test.mjs test/cdp-bridge.test.mjs",
+    "pack:release": "node scripts/build-release.mjs"
+  }
+}
