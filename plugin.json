@@ -1,10 +1,10 @@
 {
   "name": "agy-powertools-mods-session-health",
   "displayName": "Session Health Indicator (Powertools Mod)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "flycloudW",
   "homepage": "https://github.com/flycloudW/agy-powertools-mods-session-health",
   "repository": "https://github.com/flycloudW/agy-powertools-mods-session-health",
   "logo": "assets/logo.svg",
-  "description": "Adds a dynamic green/amber/red upload-load ring indicator inside Antigravity's composer footer (next to context/speed/quota) with a click-to-open popover showing per-call upload, cumulative traffic, active media burden, and Prompt Cache hit rate."
+  "description": "Adds a dynamic green/amber/red estimated upload-load ring indicator inside Antigravity's composer footer (next to context/speed/quota) with a click-to-open popover showing estimated per-step and loop payload, cumulative estimate, active image/PDF burden, and Prompt Cache hit rate."
 }
